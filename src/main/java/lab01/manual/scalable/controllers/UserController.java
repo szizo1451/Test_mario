@@ -24,6 +24,11 @@ public class UserController {
         this.userService = userService;
     }
 
+    @GetMapping("/me")
+    public User getDummyUser(){
+        return new User();
+    }
+
     @GetMapping("/hello")
     public String testUserController() {
         return "Hello from user Controller!";
